@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lab05_Ex2.2 - Infographic và Video</title>
+    <title>Trang Giới Thiệu Cá Nhân</title>
     <style>
         * {
             margin: 0;
@@ -64,20 +64,50 @@
             transform: scale(1.02);
         }
 
+        .info-box {
+            background: #f5f5f5;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #667eea;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .info-box p {
+            margin-bottom: 12px;
+            font-size: 16px;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .info-box p:last-child {
+            margin-bottom: 0;
+        }
+
+        .pdf-container {
+            position: relative;
+            width: 100%;
+            height: 600px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+
+        .pdf-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
         .video-container {
             position: relative;
             width: 100%;
-            padding-bottom: 177.78%;
-            height: 0;
-            overflow: hidden;
+            height: 400px;
             border-radius: 8px;
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
         }
 
         .video-container iframe {
-            position: absolute;
-            top: 0;
-            left: 0;
             width: 100%;
             height: 100%;
             border: none;
@@ -106,32 +136,54 @@
 </head>
 <body>
     <div class="container">
-        <h1>Lab05_Ex2.2 - Infographic & Video</h1>
+        <h1>📋 Trang Giới Thiệu Cá Nhân</h1>
         
         <div class="content">
-            <!-- Section Infographic -->
+            <!-- Section Thông Tin -->
             <div class="section">
-                <h2>📊 Infographic</h2>
-                <img src="https://i.postimg.cc/T31WBvZw/Lab05-Ex2-1.png" 
-                     alt="Infographic" 
-                     class="infographic">
+                <h2>👤 Thông Tin Cá Nhân</h2>
+                <div class="info-box">
+                    <p><strong>Họ tên:</strong> Phạm Hữu Lộc</p>
+                    <p><strong>MSSV:</strong> B2505055</p>
+                    <p><strong>Lớp:</strong> CT005HM05</p>
+                </div>
             </div>
 
-            <!-- Section Video -->
+            <!-- Section Hình Ảnh -->
+            <div class="section">
+                <h2>🖼️ Hình Ảnh</h2>
+                <img src="Lab05_Ex2.1.png" 
+                     alt="Hình Ảnh" 
+                     class="infographic">
+            </div>
+        </div>
+
+        <!-- Section Tài Liệu PDF và YouTube -->
+        <div class="content" style="margin-top: 30px;">
+            <div class="section">
+                <h2>📄 Tài Liệu PDF</h2>
+                <div class="pdf-container">
+                    <iframe 
+                        src="Lab05_Ex01.2.pdf" 
+                        title="PDF Document"
+                        loading="lazy">
+                    </iframe>
+                </div>
+            </div>
+
             <div class="section">
                 <h2>🎥 YouTube Video</h2>
                 <div class="video-container">
                     <iframe 
-                        src="https://www.youtube-nocookie.com/embed/RikuNFu5UEk" 
-                        title="YouTube video player" 
-                        allowfullscreen="" 
-                        loading="lazy" 
-                        referrerpolicy="strict-origin-when-cross-origin">
+                        src="https://www.youtube.com/embed/mK6QJ3TUfno" 
+                        title="YouTube video"
+                        allowfullscreen=""
+                        loading="lazy">
                     </iframe>
                 </div>
             </div>
         </div>
     </div>
-    <p> Nguồn AI: Copilot Github</p>
+    <p style="text-align: center; margin-top: 30px; color: rgba(255,255,255,0.8); font-size: 14px;">Phạm Hữu Lộc - Lớp CT005HM05</p>
 </body>
 </html>
